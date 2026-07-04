@@ -666,6 +666,7 @@ export default function Admin() {
                               <option value="Corporate Printing">Corporate Printing</option>
                               <option value="Educational Printing">Educational Printing</option>
                               <option value="Healthcare Printing">Healthcare Printing</option>
+                              <option value="WebApp Development">WebApp Development</option>
                             </select>
                           </div>
                           <div>
